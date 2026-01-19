@@ -1,0 +1,28 @@
+<svg width="160" height="120" viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Back Note -->
+  <rect x="20" y="20" rx="10" ry="10" width="120" height="70" fill="#2ecc71"/>
+  <rect x="30" y="30" rx="6" ry="6" width="100" height="50" fill="#b9f6ca"/>
+
+  <!-- Front Note -->
+  <rect x="10" y="10" rx="10" ry="10" width="120" height="70" fill="#27ae60"/>
+  <rect x="20" y="20" rx="6" ry="6" width="100" height="50" fill="#d9fdd3"/>
+
+  <!-- Dollar Sign -->
+  <text
+    x="70"
+    y="58"
+    font-size="36"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#27ae60"
+    font-family="Arial, sans-serif"
+  >
+    $
+  </text>
+
+  <!-- Side Circles -->
+  <circle cx="32" cy="45" r="4" fill="#27ae60"/>
+  <circle cx="108" cy="45" r="4" fill="#27ae60"/>
+
+</svg>

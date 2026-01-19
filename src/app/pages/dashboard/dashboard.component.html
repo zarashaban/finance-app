@@ -1,0 +1,122 @@
+<div class="dashboard">
+ <img
+      src="/images/background.png"
+      alt="background"
+      class="background-img"
+    />
+  <!-- Header -->
+  <div class="header">
+    <h2>Dashboard</h2>
+    <button class="add-btn">+ Add Transaction</button>
+  </div>
+
+  <!-- Top Cards -->
+  <div class="cards">
+    <div class="card  totalbalance">
+
+      <p>Total Balance</p>
+      
+      <h1>${{ totalbalance }}</h1>
+      <img src="/images/money.svg" alt="money image" class="money-img">
+    </div>
+
+    <div class="card income">
+      <p>Income</p>
+      <h2>${{ income }}</h2>
+      <img src="/images/a1.svg" alt="Dashboard image" class="dashboard-img">
+
+    </div>
+
+    <div class="card expense">
+      <p>Expenses</p>
+      <h2>${{ expense }}</h2>
+       <img src="/images/a2.svg" alt="link image" class="dashboard-img">
+    </div>
+    <div class="card saving">
+      <p>Savings</p>
+      <h2>${{ saving }}</h2>
+       <img src="/images/a3.svg" alt="link image" class="dashboard-img">
+    </div>
+    <div class="card balance">
+      <p>Balance</p>
+      <h2>${{ balance }}</h2>
+       <img src="/images/a4.svg" alt="link image" class="dashboard-img">
+    </div>
+  </div>
+
+  <!-- Middle Section -->
+  <div class="middle">
+
+    
+
+    <!-- Chart -->
+    <div class="box">
+      <h3>Spending Analytics</h3>
+      <div class="chart-placeholder">
+        
+       
+        <img src="/images/chart.svg" alt="chart image" class="chart-img">
+      </div>
+    </div>
+<!-- Savings -->
+    <div class="box">
+      <h3>Savings Goals</h3>
+       
+
+      <div class="goal">
+        <span>Buy Laptop</span>
+        <span>60%</span>
+      </div>
+      <div class="progress">
+        <div class="progress-fill"></div>
+      </div>
+
+      <div class="goal">
+        <span>Emergency Fund</span>
+        <span>40%</span>
+      </div>
+      <div class="progress">
+        <div class="progress-fill small"></div>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- Bottom Section -->
+  <div class="bottom">
+
+    <!-- Transactions -->
+    <div class="box">
+      <h3>Recent Transactions</h3>
+      
+      <div class="transaction">
+        <span>Groceries</span>
+        <span class="minus">- $120</span>
+      </div>
+
+      <div class="transaction">
+        <span>Salary</span>
+        <span class="plus">+ $3000</span>
+      </div>
+
+      <div class="transaction">
+        <span>Electric Bill</span>
+        <span class="minus">- $90</span>
+      </div>
+      <img src="/images/chart1.svg" alt="transactions image" class="chart1-img">
+
+    </div>
+
+    <!-- AI Insight -->
+    <div class="box ai">
+      <h3>AI Insights</h3>
+      <p>
+        You are likely to spend more on food next month.
+        Consider reducing dining expenses by 10%.
+      </p>
+      <button class="ai-btn">Ask AI Assistant</button>
+    </div>
+
+  </div>
+
+</div>

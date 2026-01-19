@@ -1,0 +1,108 @@
+<div class="container">
+  <img src="/images/background.png" alt="background" class="background-img" />
+
+  <div class="content">
+    <h1>Transactions</h1>
+
+    <!-- FILTER CARD -->
+    <div class="card">
+      <img src="/images/cart.png" alt="cart" class="card-bg-img" />
+      <div class="card-overlay"></div>
+
+      <div class="card-content">
+        <h3>Filters</h3>
+
+        <div class="form-group">
+          <label>Type</label>
+          <select [(ngModel)]="filters.type">
+            <option value="">All</option>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Category</label>
+          <select [(ngModel)]="filters.category">
+            <option value="">All</option>
+            <option value="Grocery">Grocery</option>
+            <option value="Bills">Bills</option>
+            <option value="Salary">Salary</option>
+            <option value="Shopping">Shopping</option>
+            <option *ngFor="let cat of categories()" [value]="cat">
+              {{ cat }}
+            </option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Account</label>
+          <select [(ngModel)]="filters.accountId">
+            <option value="">All</option>
+            <option value="1">Bank Account</option>
+            <option value="2">Jazz Cash</option>
+            <option value="3">Easy Paisa</option>
+            <option value="4">Paypal</option>
+            <option *ngFor="let acc of accounts()" [value]="acc.id">
+              {{ acc.name }}
+            </option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <button (click)="showAddForm = !showAddForm">
+      Add New Transaction
+    </button>
+
+    <!-- ADD CARD -->
+    <div *ngIf="showAddForm" class="card">
+      <h3>Add Transaction</h3>
+      <img src="/images/cart.png" alt="cart" class="card-bg-img" />
+
+      <form (ngSubmit)="saveTransaction()">
+        <input type="number" [(ngModel)]="transactionForm.amount" name="amount" required>
+        <input [(ngModel)]="transactionForm.category" name="category" required>
+        <input [(ngModel)]="transactionForm.description" name="description" required>
+        <input type="date" [(ngModel)]="transactionForm.date" name="date" required>
+
+        <select [(ngModel)]="transactionForm.type" name="type" required>
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+
+        <select [(ngModel)]="transactionForm.accountId" name="accountId" required>
+          <option value="1">Bank Account</option>
+          <option value="2">Jazz Cash</option>
+          <option value="3">Easy Paisa</option>
+          <option value="4">Paypal</option>
+        </select>
+
+        <button type="submit">Add</button>
+        <button type="button" (click)="cancelEdit()">Cancel</button>
+      </form>
+    </div>
+
+    <!-- TRANSACTIONS LIST -->
+    <div class="card">
+      <h3>Transactions ({{ filteredTransactions().length }})</h3>
+      <img src="/images/cart.png" alt="cart" class="card-bg-img" />
+
+      <table>
+        <tr *ngFor="let t of filteredTransactions()">
+          <td>{{ formatDate(t.date) }}</td>
+          <td>{{ t.category }}</td>
+          <td [class.positive]="t.type === 'income'"
+              [class.negative]="t.type === 'expense'">
+            {{ formatCurrency(t.amount, t.currency) }}
+          </td>
+          <td>{{ getAccountName(t.accountId) }}</td>
+          <td>
+            <button (click)="editTransaction(t)">Edit</button>
+            <button (click)="deleteTransaction(t.id)">Delete</button>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>

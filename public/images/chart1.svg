@@ -1,0 +1,40 @@
+<svg width="260" height="160" viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Blue Line -->
+  <polyline
+    points="10,120 40,90 70,100 100,70 130,75 160,45 190,95 220,60"
+    fill="none"
+    stroke="#3f2aff"
+    stroke-width="2.5"
+  />
+  <g fill="#3f2aff">
+    <circle cx="10" cy="120" r="3"/>
+    <circle cx="40" cy="90" r="3"/>
+    <circle cx="70" cy="100" r="3"/>
+    <circle cx="100" cy="70" r="3"/>
+    <circle cx="130" cy="75" r="3"/>
+    <circle cx="160" cy="45" r="3"/>
+    <circle cx="190" cy="95" r="3"/>
+    <circle cx="220" cy="60" r="3"/>
+  </g>
+  <polygon points="220,60 235,52 230,68" fill="#3f2aff"/>
+
+  <!-- Red Line -->
+  <polyline
+    points="10,125 40,95 70,105 100,85 130,80 160,60 190,100 220,75"
+    fill="none"
+    stroke="#ff3b3b"
+    stroke-width="2.5"
+  />
+  <polygon points="220,75 235,68 230,82" fill="#ff3b3b"/>
+
+  <!-- Green Line -->
+  <polyline
+    points="10,130 40,100 70,115 100,95 130,90 160,75 190,110 220,90"
+    fill="none"
+    stroke="#9acd32"
+    stroke-width="2.5"
+  />
+  <polygon points="220,90 235,84 230,98" fill="#9acd32"/>
+
+</svg>

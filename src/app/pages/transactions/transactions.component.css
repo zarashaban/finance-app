@@ -1,0 +1,111 @@
+.container {
+  position: relative;          /* 🔑 anchor for background */
+  min-height: 100vh;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* Background image */
+.background-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  
+}
+
+/* Optional dark overlay */
+.container::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 2;
+}
+
+/* Foreground content */
+.content {
+  position: relative;
+  z-index: 3;
+  padding: 24px;
+  
+
+}
+
+.card {
+  position: relative;
+  background: #292693;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+/* background image */
+.card-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* dark overlay */
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+/* content above image */
+.card-content {
+  position: relative;
+  z-index: 2;
+  padding: 16px;
+  color: #fff;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.positive {
+  color: #16a34a;
+}
+
+.negative {
+  color: #dc2626;
+}
+
+
+.card {
+  background: #292693;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  color: #fff;
+   position: relative; /* REQUIRED */
+  overflow: hidden;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+
+button {
+  margin-right: 6px;
+}
+
+.positive {
+  color: #28a745;
+}
+
+.negative {
+  color: #dc3545;
+}
